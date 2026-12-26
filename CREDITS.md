@@ -18,7 +18,7 @@
   Release asset: `geist-font-v1.10.0.zip` (`geist-font/Geist/otf/Geist-{Style}.otf`, upright only)  
   License: SIL Open Font License 1.1  
   Upstream copyright notice:
-  - Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)
+  - Copyright 2026 The Geist Project Authors (https://github.com/vercel/geist-font)
 
 The upstream Source Han Sans SC and Geist Sans font binaries are not committed to this repository. `scripts/fetch-sources.sh` downloads the pinned official releases into `vendor/` at build time and copies their license files there. Output fonts are renamed to `geist han sc` / `GeistHanSC-{Style}` and do not use the reserved font name `Source`.
 
