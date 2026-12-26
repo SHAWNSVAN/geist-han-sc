@@ -1,0 +1,17 @@
+# local agent / development files (kept locally, not published)
+.rope/
+AGENTS.md
+kb/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# local build artifacts not needed in source control
+dist/index.html
+dist/OFL.txt
+dist/preview.png
+vendor/SourceHanSansSC-*.otf
+vendor/Geist-*.otf
+vendor/*.zip
+vendor/*.txt
